@@ -2,6 +2,7 @@ package uid_test
 
 import (
 	"encoding/json"
+	"errors"
 	"fmt"
 
 	"github.com/google/uuid"
@@ -52,12 +53,12 @@ func ExampleFromName() {
 func ExampleParseCanonical() {
 	_, err := uid.ParseCanonical[customerTag]("0190A1B2-C3D4-7E5F-8A6B-7C8D9E0F1A2B")
 
-	fmt.Println(err)
+	fmt.Println(errors.Is(err, uid.ErrInvalid))
 
 	id, err := uid.ParseCanonical[customerTag]("0190a1b2-c3d4-7e5f-8a6b-7c8d9e0f1a2b")
 
 	fmt.Println(id, err)
 	// Output:
-	// uid: invalid uuid
+	// true
 	// 0190a1b2-c3d4-7e5f-8a6b-7c8d9e0f1a2b <nil>
 }

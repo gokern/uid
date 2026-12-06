@@ -1,3 +1,7 @@
+github.com/gokern/panics v1.0.0 h1:YUWho5lJ9y5WS5wo3PTsfMDcYNOKbb2AeAabw9xuqEk=
+github.com/gokern/panics v1.0.0/go.mod h1:oOS4YzVTEc20hoUpkTpj5pnP0hb0XNfAdpY/8w2kcjY=
+github.com/gokern/werr/v2 v2.0.0 h1:BRhqrNkxzp/0PCSjjHkzeiGJKc8G+Mok1c2F979YOBg=
+github.com/gokern/werr/v2 v2.0.0/go.mod h1:riF8RrFr0emTWj1V23GaQ24/N3/q2uLxKZYoVQwCrik=
 github.com/google/uuid v1.6.0 h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0=
 github.com/google/uuid v1.6.0/go.mod h1:TIyPZe4MgqvfeYDBFedMoGGpEw/LqOeaOT+nhxU+yHo=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=

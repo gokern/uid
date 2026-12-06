@@ -34,6 +34,7 @@ linters:
           allow:
             - $gostd
             - github.com/gokern/uid
+            - github.com/gokern/werr/v2
             - github.com/google/uuid
             - github.com/stretchr/testify
     ireturn:
@@ -42,7 +43,6 @@ linters:
         - error
         - empty
         - stdlib
-        - generic # Get/Or return the type parameter T
     revive:
       # The revive defaults, with the two naming rules tightened: a receiver is
       # one or two letters, and initialisms keep one case.

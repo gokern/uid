@@ -17,7 +17,7 @@ string, not as an array of 16 numbers.
 go get github.com/gokern/uid
 ```
 
-Requires Go 1.27.4+.
+Requires Go 1.26+.
 
 ```go
 type (
